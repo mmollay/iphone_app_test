@@ -1,0 +1,26 @@
+name: GoogleAuthTest
+options:
+  bundleIdPrefix: at.habdawas
+  deploymentTarget:
+    iOS: "16.0"
+
+packages:
+  Supabase:
+    url: https://github.com/supabase/supabase-swift
+    from: 2.5.0
+
+targets:
+  GoogleAuthTest:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: at.habdawas.googleauthtest
+        DEVELOPMENT_TEAM: G5QYXZ4B6L
+        CODE_SIGN_STYLE: Automatic
+        INFOPLIST_FILE: Sources/Info.plist
+    dependencies:
+      - package: Supabase
+        product: Supabase
